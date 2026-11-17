@@ -162,7 +162,6 @@
   --t-release: 160ms;
   --t-hover: 120ms;
   --t-fade: 220ms;
-  --t-theme: 240ms;
 }
 
 @supports (transition-timing-function: linear(0, 1)) {
